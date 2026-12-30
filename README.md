@@ -11,6 +11,7 @@ Compares what the system says is on the shelf with what was actually counted.
 one entry per scan, so the same sku can appear several times and gets added up.
 
 The report lists every sku where the two disagree, worst value first.
+Discontinued skus are left out, and scanning one is not reported as unknown.
 
 Add `--recount` for a list of bins to check again, or `--csv` for the spreadsheet.
 
